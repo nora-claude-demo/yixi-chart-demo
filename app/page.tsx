@@ -1017,7 +1017,7 @@ export default function Home() {
           </div>
           <a
             className="guide-entry"
-            href={assetPath("/guide")}
+            href={assetPath("/guide/")}
             aria-label="查看使用说明"
           >
             <span className="guide-entry-label">说明</span>

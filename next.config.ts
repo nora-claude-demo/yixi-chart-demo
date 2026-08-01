@@ -8,6 +8,7 @@ const nextConfig: NextConfig = {
     ? {
         output: "export" as const,
         basePath,
+        trailingSlash: true,
         images: {
           unoptimized: true,
         },
